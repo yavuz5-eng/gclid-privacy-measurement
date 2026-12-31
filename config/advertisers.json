@@ -1,0 +1,36 @@
+{
+  "_comment": "Synthetic advertiser profiles for the controlled testbed. Each profile is a DESIGNED scenario, not a measurement of any real advertiser. Fields: path = redirect hops between the ad click and the landing page; linker = how the first-party conversion-linker script treats consent ('ignore' stores gclid regardless of banner choice, 'respect' only after Accept, 'none' never stores); cookie_days = max-age of the first-party gclid cookie; storage = where the linker persists gclid; referrer_policy = <meta name=referrer> on the landing page ('default' = no meta, browser default applies); banner = whether a consent banner is shown; tags = third-party tags on the landing page; tag_consent = whether third-party tags wait for Accept.",
+  "advertisers": [
+    {"id": "adv01", "path": ["adservices"],                 "linker": "ignore",  "cookie_days": 90,  "storage": "cookie",       "referrer_policy": "default",                     "banner": true,  "tag_consent": "respect", "tags": ["analytics", "conversion"]},
+    {"id": "adv02", "path": ["adservices", "dclick"],       "linker": "ignore",  "cookie_days": 395, "storage": "cookie",       "referrer_policy": "default",                     "banner": true,  "tag_consent": "ignore",  "tags": ["analytics", "conversion", "meta", "cdnfont"]},
+    {"id": "adv03", "path": ["adservices"],                 "linker": "respect", "cookie_days": 90,  "storage": "cookie",       "referrer_policy": "default",                     "banner": true,  "tag_consent": "respect", "tags": ["analytics", "meta", "msuet"]},
+    {"id": "adv04", "path": ["adservices"],                 "linker": "respect", "cookie_days": 180, "storage": "cookie",       "referrer_policy": "unsafe-url",                  "banner": true,  "tag_consent": "respect", "tags": ["analytics", "cdnfont", "socialwidget"]},
+    {"id": "adv05", "path": ["adservices"],                 "linker": "ignore",  "cookie_days": 30,  "storage": "cookie+localStorage", "referrer_policy": "default",              "banner": true,  "tag_consent": "respect", "tags": ["analytics", "tradedesk"]},
+    {"id": "adv06", "path": ["adservices", "dclick"],       "linker": "respect", "cookie_days": 730, "storage": "cookie",       "referrer_policy": "default",                     "banner": true,  "tag_consent": "ignore",  "tags": ["conversion", "meta", "tradedesk"]},
+    {"id": "adv07", "path": ["adservices"],                 "linker": "ignore",  "cookie_days": 395, "storage": "cookie",       "referrer_policy": "no-referrer-when-downgrade",  "banner": true,  "tag_consent": "ignore",  "tags": ["analytics", "cdnfont", "socialwidget", "msuet"]},
+    {"id": "adv08", "path": ["adservices", "thirdredirect"], "linker": "ignore", "cookie_days": 90,  "storage": "cookie",       "referrer_policy": "default",                     "banner": true,  "tag_consent": "respect", "tags": ["analytics", "conversion"]},
+    {"id": "adv09", "path": ["adservices"],                 "linker": "ignore",  "cookie_days": 1,   "storage": "cookie",       "referrer_policy": "unsafe-url",                  "banner": true,  "tag_consent": "ignore",  "tags": ["analytics", "b64tracker", "cdnfont"]},
+    {"id": "adv10", "path": ["adservices", "dclick"],       "linker": "respect", "cookie_days": 90,  "storage": "cookie",       "referrer_policy": "default",                     "banner": true,  "tag_consent": "respect", "tags": ["conversion", "meta"]},
+    {"id": "adv11", "path": ["adservices"],                 "linker": "ignore",  "cookie_days": 395, "storage": "cookie",       "referrer_policy": "default",                     "banner": false, "tag_consent": "respect", "tags": ["analytics", "conversion", "meta", "msuet", "tradedesk"]},
+    {"id": "adv12", "path": ["adservices"],                 "linker": "none",    "cookie_days": 0,   "storage": "none",         "referrer_policy": "default",                     "banner": true,  "tag_consent": "ignore",  "tags": ["analytics", "cdnfont"]}
+  ],
+  "_vendor_comment": "Third-party tag behaviour. channel = how the tag carries data: 'url_full' sends location.href in a query parameter, 'url_gclid' sends the gclid value explicitly, 'url_b64' sends base64(gclid), 'static' requests a resource with no page data (only the Referer header can carry the URL). sets_cookie = the vendor responds with a SameSite=None;Secure cookie whose value contains the gclid it received. owner = company label used for aggregation.",
+  "vendors": {
+    "analytics":     {"host": "analytics.test",      "owner": "GoogleSim",   "channel": "url_full",  "sets_cookie": false},
+    "conversion":    {"host": "adservices.test",     "owner": "GoogleSim",   "channel": "url_gclid", "sets_cookie": true},
+    "meta":          {"host": "pixel-meta.test",     "owner": "MetaSim",     "channel": "url_full",  "sets_cookie": true},
+    "msuet":         {"host": "uet-ms.test",         "owner": "MicrosoftSim","channel": "url_full",  "sets_cookie": false},
+    "tradedesk":     {"host": "tradedesk.test",      "owner": "TradeDeskSim","channel": "url_gclid", "sets_cookie": true},
+    "cdnfont":       {"host": "cdn-fonts.test",      "owner": "CdnSim",      "channel": "static",    "sets_cookie": false},
+    "socialwidget":  {"host": "social-widget.test",  "owner": "SocialSim",   "channel": "static",    "sets_cookie": false},
+    "b64tracker":    {"host": "b64-tracker.test",    "owner": "ObfuscSim",   "channel": "url_b64",   "sets_cookie": false}
+  },
+  "redirectors": {
+    "adservices":    "adservices.test",
+    "dclick":        "dclick.test",
+    "thirdredirect": "adserver-x.test"
+  },
+  "videos_per_advertiser": 1,
+  "repetitions": 5,
+  "seed": 2026
+}

@@ -1,0 +1,190 @@
+{
+  "baseline": {
+    "candidates_after_paper_heuristics": [
+      {
+        "source": "cookie",
+        "key": "_fbc_sim",
+        "interactions": 25,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "cookie",
+        "key": "_gcl_aw",
+        "interactions": 55,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "cookie",
+        "key": "gcl_conv",
+        "interactions": 30,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "cookie",
+        "key": "ttd_gid",
+        "interactions": 15,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "localStorage",
+        "key": "_gcl_ls",
+        "interactions": 5,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "ai",
+        "interactions": 60,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "cb",
+        "interactions": 60,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "d",
+        "interactions": 5,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "gclid",
+        "interactions": 60,
+        "values_seen_on_>=2_domains": 60
+      }
+    ],
+    "discard_reasons": {
+      "not_unique": 2030,
+      "timestamp": 450
+    },
+    "query_keys_whose_value_is_seen_on_>=2_domains": {
+      "gclid": 410
+    }
+  },
+  "rejection": {
+    "candidates_after_paper_heuristics": [
+      {
+        "source": "cookie",
+        "key": "_fbc_sim",
+        "interactions": 15,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "cookie",
+        "key": "_gcl_aw",
+        "interactions": 35,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "cookie",
+        "key": "gcl_conv",
+        "interactions": 15,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "cookie",
+        "key": "ttd_gid",
+        "interactions": 10,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "localStorage",
+        "key": "_gcl_ls",
+        "interactions": 5,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "ai",
+        "interactions": 60,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "cb",
+        "interactions": 40,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "d",
+        "interactions": 5,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "gclid",
+        "interactions": 60,
+        "values_seen_on_>=2_domains": 40
+      }
+    ],
+    "discard_reasons": {
+      "not_unique": 1540,
+      "timestamp": 320
+    },
+    "query_keys_whose_value_is_seen_on_>=2_domains": {
+      "gclid": 260
+    }
+  },
+  "strip": {
+    "candidates_after_paper_heuristics": [
+      {
+        "source": "query",
+        "key": "ai",
+        "interactions": 60,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "cb",
+        "interactions": 60,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "gclid",
+        "interactions": 60,
+        "values_seen_on_>=2_domains": 20
+      }
+    ],
+    "discard_reasons": {
+      "not_unique": 2245,
+      "timestamp": 380
+    },
+    "query_keys_whose_value_is_seen_on_>=2_domains": {
+      "gclid": 40
+    }
+  },
+  "reject_strip": {
+    "candidates_after_paper_heuristics": [
+      {
+        "source": "query",
+        "key": "ai",
+        "interactions": 60,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "cb",
+        "interactions": 40,
+        "values_seen_on_>=2_domains": 0
+      },
+      {
+        "source": "query",
+        "key": "gclid",
+        "interactions": 60,
+        "values_seen_on_>=2_domains": 20
+      }
+    ],
+    "discard_reasons": {
+      "not_unique": 1765,
+      "timestamp": 300
+    },
+    "query_keys_whose_value_is_seen_on_>=2_domains": {
+      "gclid": 40
+    }
+  }
+}

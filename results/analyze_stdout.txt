@@ -1,0 +1,68 @@
+
+=== baseline ===
+{
+ "total_video_visits": "12 x 5",
+ "ad_interactions_with_landing": 60,
+ "failed_attempts": 0,
+ "unique_advertisers": 12,
+ "url_paths_with_gclid": 60,
+ "url_paths_where_gclid_only_in_a_Location_header": 0,
+ "interactions_with_>=1_path_with_gclid": 60,
+ "interactions_where_landing_url_carried_gclid": 60,
+ "unique_advertisers_storing_gclid_cookie": 11,
+ "unique_advertisers_storing_gclid_localStorage": 1,
+ "unique_advertisers_with_google_gclid_cookie": 6
+}
+leakage: {'cookie': {'advertisers': 8, 'receivers': 3}, 'referer': {'advertisers': 3, 'receivers': 5}, 'url': {'advertisers': 12, 'receivers': 5}, 'total': {'advertisers': 12, 'receivers': 8}}
+scoring: {'url': {'TP': 135, 'FP': 0, 'FN': 0, 'precision': 1.0, 'recall': 1.0}, 'referer': {'TP': 50, 'FP': 0, 'FN': 0, 'precision': 1.0, 'recall': 1.0}, 'cookie': {'TP': 70, 'FP': 0, 'FN': 0, 'precision': 1.0, 'recall': 1.0}, 'url_b64': {'TP': 0, 'FP': 0, 'FN': 5, 'precision': None, 'recall': 0.0}}
+
+=== rejection ===
+{
+ "total_video_visits": "12 x 5",
+ "ad_interactions_with_landing": 60,
+ "failed_attempts": 0,
+ "unique_advertisers": 12,
+ "url_paths_with_gclid": 60,
+ "url_paths_where_gclid_only_in_a_Location_header": 0,
+ "interactions_with_>=1_path_with_gclid": 60,
+ "interactions_where_landing_url_carried_gclid": 60,
+ "unique_advertisers_storing_gclid_cookie": 7,
+ "unique_advertisers_storing_gclid_localStorage": 1,
+ "unique_advertisers_with_google_gclid_cookie": 3
+}
+leakage: {'cookie': {'advertisers': 3, 'receivers': 3}, 'referer': {'advertisers': 2, 'receivers': 5}, 'url': {'advertisers': 6, 'receivers': 5}, 'total': {'advertisers': 6, 'receivers': 8}}
+scoring: {'url': {'TP': 75, 'FP': 0, 'FN': 0, 'precision': 1.0, 'recall': 1.0}, 'referer': {'TP': 35, 'FP': 0, 'FN': 0, 'precision': 1.0, 'recall': 1.0}, 'cookie': {'TP': 40, 'FP': 0, 'FN': 0, 'precision': 1.0, 'recall': 1.0}, 'url_b64': {'TP': 0, 'FP': 0, 'FN': 5, 'precision': None, 'recall': 0.0}}
+
+=== strip ===
+{
+ "total_video_visits": "12 x 5",
+ "ad_interactions_with_landing": 60,
+ "failed_attempts": 0,
+ "unique_advertisers": 12,
+ "url_paths_with_gclid": 20,
+ "url_paths_where_gclid_only_in_a_Location_header": 40,
+ "interactions_with_>=1_path_with_gclid": 20,
+ "interactions_where_landing_url_carried_gclid": 0,
+ "unique_advertisers_storing_gclid_cookie": 0,
+ "unique_advertisers_storing_gclid_localStorage": 0,
+ "unique_advertisers_with_google_gclid_cookie": 0
+}
+leakage: {'cookie': {'advertisers': 0, 'receivers': 0}, 'referer': {'advertisers': 0, 'receivers': 0}, 'url': {'advertisers': 0, 'receivers': 0}, 'total': {'advertisers': 0, 'receivers': 0}}
+scoring: {'url': {'TP': 0, 'FP': 0, 'FN': 0, 'precision': None, 'recall': None}, 'referer': {'TP': 0, 'FP': 0, 'FN': 0, 'precision': None, 'recall': None}, 'cookie': {'TP': 0, 'FP': 0, 'FN': 0, 'precision': None, 'recall': None}, 'url_b64': {'TP': 0, 'FP': 0, 'FN': 0, 'precision': None, 'recall': None}}
+
+=== reject_strip ===
+{
+ "total_video_visits": "12 x 5",
+ "ad_interactions_with_landing": 60,
+ "failed_attempts": 0,
+ "unique_advertisers": 12,
+ "url_paths_with_gclid": 20,
+ "url_paths_where_gclid_only_in_a_Location_header": 40,
+ "interactions_with_>=1_path_with_gclid": 20,
+ "interactions_where_landing_url_carried_gclid": 0,
+ "unique_advertisers_storing_gclid_cookie": 0,
+ "unique_advertisers_storing_gclid_localStorage": 0,
+ "unique_advertisers_with_google_gclid_cookie": 0
+}
+leakage: {'cookie': {'advertisers': 0, 'receivers': 0}, 'referer': {'advertisers': 0, 'receivers': 0}, 'url': {'advertisers': 0, 'receivers': 0}, 'total': {'advertisers': 0, 'receivers': 0}}
+scoring: {'url': {'TP': 0, 'FP': 0, 'FN': 0, 'precision': None, 'recall': None}, 'referer': {'TP': 0, 'FP': 0, 'FN': 0, 'precision': None, 'recall': None}, 'cookie': {'TP': 0, 'FP': 0, 'FN': 0, 'precision': None, 'recall': None}, 'url_b64': {'TP': 0, 'FP': 0, 'FN': 0, 'precision': None, 'recall': None}}

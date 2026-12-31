@@ -1,0 +1,58 @@
+{
+ "baseline": {
+  "adserver-x.test|url": 5,
+  "adservices.test|cookie": 30,
+  "adservices.test|cookie_sent": 30,
+  "adservices.test|url": 30,
+  "advertiser|cookie_sent": 55,
+  "advertiser|referer": 12,
+  "advertiser|url": 60,
+  "analytics.test|referer": 15,
+  "analytics.test|url": 50,
+  "b64-tracker.test|referer": 5,
+  "b64-tracker.test|url_b64": 5,
+  "cdn-fonts.test|referer": 15,
+  "dclick.test|url": 15,
+  "pixel-meta.test|cookie": 25,
+  "pixel-meta.test|cookie_sent": 25,
+  "pixel-meta.test|url": 25,
+  "social-widget.test|referer": 10,
+  "tradedesk.test|cookie": 15,
+  "tradedesk.test|cookie_sent": 15,
+  "tradedesk.test|url": 15,
+  "uet-ms.test|referer": 5,
+  "uet-ms.test|url": 15
+ },
+ "rejection": {
+  "adserver-x.test|url": 5,
+  "adservices.test|cookie": 15,
+  "adservices.test|cookie_sent": 15,
+  "adservices.test|url": 15,
+  "advertiser|cookie_sent": 35,
+  "advertiser|referer": 12,
+  "advertiser|url": 60,
+  "analytics.test|referer": 10,
+  "analytics.test|url": 25,
+  "b64-tracker.test|referer": 5,
+  "b64-tracker.test|url_b64": 5,
+  "cdn-fonts.test|referer": 10,
+  "dclick.test|url": 15,
+  "pixel-meta.test|cookie": 15,
+  "pixel-meta.test|cookie_sent": 15,
+  "pixel-meta.test|url": 15,
+  "social-widget.test|referer": 5,
+  "tradedesk.test|cookie": 10,
+  "tradedesk.test|cookie_sent": 10,
+  "tradedesk.test|url": 10,
+  "uet-ms.test|referer": 5,
+  "uet-ms.test|url": 10
+ },
+ "strip": {
+  "adserver-x.test|url": 5,
+  "dclick.test|url": 15
+ },
+ "reject_strip": {
+  "adserver-x.test|url": 5,
+  "dclick.test|url": 15
+ }
+}

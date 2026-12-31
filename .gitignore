@@ -1,0 +1,14 @@
+# testbed TLS sertifikası — repoya girmez, README'deki openssl komutuyla üretilir
+certs/
+*.pem
+*.key
+# paketlenmiş bağımlılık (requirements.txt üzerinden kurulur)
+*.whl
+# python / ortam
+__pycache__/
+*.pyc
+.venv/
+venv/
+# tarayıcı geçici profilleri
+*-profile/
+.cache/

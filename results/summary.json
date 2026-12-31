@@ -1,0 +1,250 @@
+{
+  "baseline": {
+    "run": "baseline",
+    "table1": {
+      "total_video_visits": "12 x 5",
+      "ad_interactions_with_landing": 60,
+      "failed_attempts": 0,
+      "unique_advertisers": 12,
+      "url_paths_with_gclid": 60,
+      "url_paths_where_gclid_only_in_a_Location_header": 0,
+      "interactions_with_>=1_path_with_gclid": 60,
+      "interactions_where_landing_url_carried_gclid": 60,
+      "unique_advertisers_storing_gclid_cookie": 11,
+      "unique_advertisers_storing_gclid_localStorage": 1,
+      "unique_advertisers_with_google_gclid_cookie": 6
+    },
+    "fig4_expiry_bins_per_advertiser": {
+      "[0-1]": 1,
+      "(1-10]": 0,
+      "(10-90)": 1,
+      "[90-365)": 5,
+      ">=365": 4
+    },
+    "table2_domain_paths": {
+      "adservices.test -> Advertiser": 40,
+      "adservices.test -> dclick.test -> Advertiser": 15,
+      "adservices.test -> adserver-x.test -> Advertiser": 5
+    },
+    "table3_leakage": {
+      "cookie": {
+        "advertisers": 8,
+        "receivers": 3
+      },
+      "referer": {
+        "advertisers": 3,
+        "receivers": 5
+      },
+      "url": {
+        "advertisers": 12,
+        "receivers": 5
+      },
+      "total": {
+        "advertisers": 12,
+        "receivers": 8
+      }
+    },
+    "fig5_receivers_pct_of_advertisers": {
+      "analytics.test": 83.3,
+      "adservices.test": 50.0,
+      "pixel-meta.test": 41.7,
+      "uet-ms.test": 25.0,
+      "cdn-fonts.test": 25.0,
+      "tradedesk.test": 25.0,
+      "social-widget.test": 16.7,
+      "b64-tracker.test": 8.3
+    },
+    "fig5_owners_pct_of_advertisers": {
+      "GoogleSim": 100.0,
+      "MetaSim": 41.7,
+      "MicrosoftSim": 25.0,
+      "CdnSim": 25.0,
+      "TradeDeskSim": 25.0,
+      "SocialSim": 16.7,
+      "ObfuscSim": 8.3
+    },
+    "fig6_per_video_mean": {
+      "ad_interactions": 5,
+      "url_paths_with_gclid": 5,
+      "embedded_third_parties_with_gclid": 13.75,
+      "note": "sum over the 5 repetitions per video, then mean over videos (paper Fig. 6 definition: per-video totals aggregated across five runs)"
+    }
+  },
+  "rejection": {
+    "run": "rejection",
+    "table1": {
+      "total_video_visits": "12 x 5",
+      "ad_interactions_with_landing": 60,
+      "failed_attempts": 0,
+      "unique_advertisers": 12,
+      "url_paths_with_gclid": 60,
+      "url_paths_where_gclid_only_in_a_Location_header": 0,
+      "interactions_with_>=1_path_with_gclid": 60,
+      "interactions_where_landing_url_carried_gclid": 60,
+      "unique_advertisers_storing_gclid_cookie": 7,
+      "unique_advertisers_storing_gclid_localStorage": 1,
+      "unique_advertisers_with_google_gclid_cookie": 3
+    },
+    "fig4_expiry_bins_per_advertiser": {
+      "[0-1]": 1,
+      "(1-10]": 0,
+      "(10-90)": 1,
+      "[90-365)": 2,
+      ">=365": 3
+    },
+    "table2_domain_paths": {
+      "adservices.test -> Advertiser": 40,
+      "adservices.test -> dclick.test -> Advertiser": 15,
+      "adservices.test -> adserver-x.test -> Advertiser": 5
+    },
+    "table3_leakage": {
+      "cookie": {
+        "advertisers": 3,
+        "receivers": 3
+      },
+      "referer": {
+        "advertisers": 2,
+        "receivers": 5
+      },
+      "url": {
+        "advertisers": 6,
+        "receivers": 5
+      },
+      "total": {
+        "advertisers": 6,
+        "receivers": 8
+      }
+    },
+    "fig5_receivers_pct_of_advertisers": {
+      "analytics.test": 41.7,
+      "adservices.test": 25.0,
+      "pixel-meta.test": 25.0,
+      "tradedesk.test": 16.7,
+      "cdn-fonts.test": 16.7,
+      "uet-ms.test": 16.7,
+      "social-widget.test": 8.3,
+      "b64-tracker.test": 8.3
+    },
+    "fig5_owners_pct_of_advertisers": {
+      "GoogleSim": 50.0,
+      "MetaSim": 25.0,
+      "TradeDeskSim": 16.7,
+      "CdnSim": 16.7,
+      "MicrosoftSim": 16.7,
+      "SocialSim": 8.3,
+      "ObfuscSim": 8.3
+    },
+    "fig6_per_video_mean": {
+      "ad_interactions": 5,
+      "url_paths_with_gclid": 5,
+      "embedded_third_parties_with_gclid": 7.92,
+      "note": "sum over the 5 repetitions per video, then mean over videos (paper Fig. 6 definition: per-video totals aggregated across five runs)"
+    }
+  },
+  "strip": {
+    "run": "strip",
+    "table1": {
+      "total_video_visits": "12 x 5",
+      "ad_interactions_with_landing": 60,
+      "failed_attempts": 0,
+      "unique_advertisers": 12,
+      "url_paths_with_gclid": 20,
+      "url_paths_where_gclid_only_in_a_Location_header": 40,
+      "interactions_with_>=1_path_with_gclid": 20,
+      "interactions_where_landing_url_carried_gclid": 0,
+      "unique_advertisers_storing_gclid_cookie": 0,
+      "unique_advertisers_storing_gclid_localStorage": 0,
+      "unique_advertisers_with_google_gclid_cookie": 0
+    },
+    "fig4_expiry_bins_per_advertiser": {
+      "[0-1]": 0,
+      "(1-10]": 0,
+      "(10-90)": 0,
+      "[90-365)": 0,
+      ">=365": 0
+    },
+    "table2_domain_paths": {
+      "adservices.test -> dclick.test -> Advertiser": 15,
+      "adservices.test -> adserver-x.test -> Advertiser": 5
+    },
+    "table3_leakage": {
+      "cookie": {
+        "advertisers": 0,
+        "receivers": 0
+      },
+      "referer": {
+        "advertisers": 0,
+        "receivers": 0
+      },
+      "url": {
+        "advertisers": 0,
+        "receivers": 0
+      },
+      "total": {
+        "advertisers": 0,
+        "receivers": 0
+      }
+    },
+    "fig5_receivers_pct_of_advertisers": {},
+    "fig5_owners_pct_of_advertisers": {},
+    "fig6_per_video_mean": {
+      "ad_interactions": 5,
+      "url_paths_with_gclid": 1.67,
+      "embedded_third_parties_with_gclid": 0,
+      "note": "sum over the 5 repetitions per video, then mean over videos (paper Fig. 6 definition: per-video totals aggregated across five runs)"
+    }
+  },
+  "reject_strip": {
+    "run": "reject_strip",
+    "table1": {
+      "total_video_visits": "12 x 5",
+      "ad_interactions_with_landing": 60,
+      "failed_attempts": 0,
+      "unique_advertisers": 12,
+      "url_paths_with_gclid": 20,
+      "url_paths_where_gclid_only_in_a_Location_header": 40,
+      "interactions_with_>=1_path_with_gclid": 20,
+      "interactions_where_landing_url_carried_gclid": 0,
+      "unique_advertisers_storing_gclid_cookie": 0,
+      "unique_advertisers_storing_gclid_localStorage": 0,
+      "unique_advertisers_with_google_gclid_cookie": 0
+    },
+    "fig4_expiry_bins_per_advertiser": {
+      "[0-1]": 0,
+      "(1-10]": 0,
+      "(10-90)": 0,
+      "[90-365)": 0,
+      ">=365": 0
+    },
+    "table2_domain_paths": {
+      "adservices.test -> dclick.test -> Advertiser": 15,
+      "adservices.test -> adserver-x.test -> Advertiser": 5
+    },
+    "table3_leakage": {
+      "cookie": {
+        "advertisers": 0,
+        "receivers": 0
+      },
+      "referer": {
+        "advertisers": 0,
+        "receivers": 0
+      },
+      "url": {
+        "advertisers": 0,
+        "receivers": 0
+      },
+      "total": {
+        "advertisers": 0,
+        "receivers": 0
+      }
+    },
+    "fig5_receivers_pct_of_advertisers": {},
+    "fig5_owners_pct_of_advertisers": {},
+    "fig6_per_video_mean": {
+      "ad_interactions": 5,
+      "url_paths_with_gclid": 1.67,
+      "embedded_third_parties_with_gclid": 0,
+      "note": "sum over the 5 repetitions per video, then mean over videos (paper Fig. 6 definition: per-video totals aggregated across five runs)"
+    }
+  }
+}

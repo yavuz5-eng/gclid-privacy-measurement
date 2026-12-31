@@ -1,0 +1,130 @@
+{
+  "baseline": {
+    "url": {
+      "TP": 135,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "referer": {
+      "TP": 50,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "cookie": {
+      "TP": 70,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "url_b64": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 5,
+      "precision": null,
+      "recall": 0.0
+    },
+    "missed_examples": {
+      "b64-tracker.test|url_b64": 5
+    }
+  },
+  "rejection": {
+    "url": {
+      "TP": 75,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "referer": {
+      "TP": 35,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "cookie": {
+      "TP": 40,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "url_b64": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 5,
+      "precision": null,
+      "recall": 0.0
+    },
+    "missed_examples": {
+      "b64-tracker.test|url_b64": 5
+    }
+  },
+  "strip": {
+    "url": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null
+    },
+    "referer": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null
+    },
+    "cookie": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null
+    },
+    "url_b64": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null
+    },
+    "missed_examples": {}
+  },
+  "reject_strip": {
+    "url": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null
+    },
+    "referer": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null
+    },
+    "cookie": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null
+    },
+    "url_b64": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": null,
+      "recall": null
+    },
+    "missed_examples": {}
+  }
+}

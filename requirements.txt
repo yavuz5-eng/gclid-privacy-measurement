@@ -1,0 +1,3 @@
+playwright>=1.45
+matplotlib>=3.8
+pyenchant>=3.2   # optional: dictionary-based 'plain-text word' filter (falls back to a regex)

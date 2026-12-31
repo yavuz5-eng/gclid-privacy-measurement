@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {"transform": {"queryTransform": {"removeParams": ["gclid", "fbclid", "msclkid"]}}}
+    },
+    "condition": {"regexFilter": "[?&](gclid|fbclid|msclkid)=", "resourceTypes": ["main_frame", "sub_frame"]}
+  }
+]

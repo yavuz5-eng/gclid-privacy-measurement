@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Click-ID stripper (testbed defense)",
+  "version": "1.0",
+  "description": "Removes gclid/fbclid/msclkid from top-level navigations, including redirect hops (query filtering as done by Brave).",
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": ["<all_urls>"],
+  "declarative_net_request": {
+    "rule_resources": [{"id": "strip", "enabled": true, "path": "rules.json"}]
+  }
+}
